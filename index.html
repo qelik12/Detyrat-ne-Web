@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detyra - 6</title>
+</head>
+<body>
+
+    <button onclick="
+        const emri = prompt('1. Shkruani emrin:');
+        const mosha = prompt('1. Shkruani moshën:');
+        if (emri && mosha) {
+            alert('Emri: ' + emri + ' | Mosha: ' + mosha);
+        } else {
+            alert('Të dhënat e paplota.');
+        }">Kliko Detyra - 1</button>
+
+        <br><br>
+
+        <button onclick="
+        const numri1 = prompt('1. Shkruani nr e pare:');
+        const numri2 = prompt('2. Shkruani nr. e dyte:');
+        if (numri1 && numri2) {
+            alert('Shuma e numrit te pare ' + numri1 + ' dhe numrit te dyte ' + numri2 + ' eshte ' + numri1 + numri2);
+        }">Kliko Detyra - 2</button>
+
+        <br><br>
+
+        <button onclick="
+        const numriStr = prompt('3. Shkruani një numër të plotë:');
+        const numri = parseInt(numriStr);
+        if (!isNaN(numri)) {
+            if (numri % 2 === 0) {
+                alert('Numri ' + numri + ' është ÇIFT.');
+            } else {
+                alert('Numri ' + numri + ' është TEK.');
+            }
+        } else {
+            alert('Futni një numër të vlefshëm.');
+        }">Kliko Detyra - 3</button>
+
+        <br><br>
+
+        <button onclick="
+        const fjala1 = prompt('Shkruani nje fjale: ');
+        const fjala2 = prompt('Shkruani nje fjale tjeter: ');
+        if (fjala1 && fjala2) {
+            alert('Fjalia e krijuar: ' + fjala1 + ' ' + fjala2);
+        }">Kliko Detyra - 4</button>
+    
+</body>
+</html>
